@@ -1,0 +1,17 @@
+flask
+pandas
+numpy
+scikit-learn
+nltk
+requests
+vaderSentiment
+pytrends
+matplotlib
+seaborn
+plotly
+pymongo
+mysql-connector-python
+beautifulsoup4
+lxml
+python-dotenv
+groq

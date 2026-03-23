@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MemePulse AI | Trend Prediction Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="glass-bg"></div>
+    
+    <div class="container">
+        <header>
+            <div class="logo">
+                <span class="pulse"></span>
+                <h1>MemePulse<span>AI</span></h1>
+            </div>
+            <div class="status-bar">
+                <div class="live-indicator">LIVE DATA</div>
+                <div id="last-updated">Updating...</div>
+            </div>
+        </header>
+
+        <main>
+            <section class="hero">
+                <div class="hero-content">
+                    <h2>Meme Coin <span>Intelligence</span></h2>
+                    <p>Real-time social sentiment meets predictive AI modeling.</p>
+                </div>
+                <div class="stats-overview">
+                    <div class="stat-card" id="top-sentiment">
+                        <label>Top Sentiment</label>
+                        <div class="value">N/A</div>
+                    </div>
+                    <div class="stat-card" id="market-mood">
+                        <label>Market Mood</label>
+                        <div class="value">Analyzing...</div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="grid-container">
+                <div class="card chart-card">
+                    <h3>Sentiment Analysis <span>(Last 24h)</span></h3>
+                    <canvas id="sentimentChart"></canvas>
+                </div>
+
+                <div class="card trends-card">
+                    <h3>Trending Meme Coins</h3>
+                    <div class="table-container">
+                        <table id="trends-table">
+                            <thead>
+                                <tr>
+                                    <th>Coin</th>
+                                    <th>Price</th>
+                                    <th>24h %</th>
+                                    <th>Sentiment</th>
+                                    <th>AI Prediction</th>
+                                    <th>AI Insight</th>
+                                </tr>
+                            </thead>
+                            <tbody id="trends-body">
+                                <!-- Data injected here -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <section class="alerts" id="alert-container">
+                <!-- Alerts injected here -->
+            </section>
+        </main>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
